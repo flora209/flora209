@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+<style>
+text{font-family:'Trebuchet MS',Verdana,sans-serif;text-anchor:middle;fill:#3d3000}
+.w{animation:w 9s ease-in-out infinite alternate}.w2{animation-duration:13s;animation-direction:alternate-reverse}
+@keyframes w{from{transform:translateX(0)}to{transform:translateX(-300px)}}
+.s{animation:s 2s ease-in-out infinite alternate}.d{animation-delay:1s}
+@keyframes s{from{opacity:.2}to{opacity:1}}
+</style>
+<clipPath id="c"><rect width="900" height="220" rx="24"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="900" height="220" fill="#ffd93d"/>
+<path class="w" fill="#fff" opacity=".5" d="M0 170Q150 130 300 170T600 170T900 170T1200 170V220H0Z"/>
+<path class="w w2" fill="#fff" d="M0 190Q150 160 300 190T600 190T900 190T1200 190V220H0Z"/>
+<text x="450" y="90" font-size="52" font-weight="bold">Flora</text>
+<text x="450" y="132" font-size="20">CS Student | Frontend + Python/NLP | Building things that matter</text>
+</g></svg>

@@ -1,72 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi%2C%20I'm%20Flora%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20Frontend%20%2B%20Python%2FNLP%20%7C%20Building%20things%20that%20matter&descAlignY=58&descSize=16" width="100%"/>
+<img src="assets/header.svg" alt="Hi, I'm Flora" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7EE787&center=true&vCenter=true&width=600&lines=CS+student+from+Albania;Frontend+%2B+Python+%2B+NLP;Building+things+that+matter+%E2%9C%A8;Powered+by+coffee+and+Coca-Cola" alt="Typing SVG" />
-</a>
+<img src="https://img.shields.io/badge/Tirana-Albania-ffd21f?style=for-the-badge" alt="location"/>
+<img src="https://komarev.com/ghpvc/?username=flora209&label=PROFILE+VIEWS&color=e6a100&style=for-the-badge" alt="profile views"/>
 
-<br/>
-
-<img src="https://img.shields.io/badge/Tirana-Albania-e41e20?style=flat-square" alt="location"/>
+<img src="assets/cat.svg" alt="animated yellow cat" width="240"/>
 
 </div>
 
 ---
-
-## 🧑‍💻 About me
-
-- 🎓 Computer Science student
-- 🎨 I love building clean, useful frontends
-- 🧠 Exploring **NLP** and AI with Python
-- 🌱 Currently learning: React, TypeScript, transformers
-- 💬 Ask me about: HTML/CSS/JS, Python, building projects that help people
-- 🎧 Usually coding with headphones on
-
----
-
-## 🛠️ Tech Stack
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### [View my portfolio](https://flora209.github.io/flora209/)
+
+</div>
+
+## About me
+
+- Computer Science student
+- I love building clean, useful frontends
+- Exploring **NLP** and AI with Python
+- Currently learning: React, TypeScript, transformers
+- Ask me about: HTML/CSS/JS, Python, building projects that help people
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-ffd21f?style=for-the-badge&logo=html5&logoColor=3d3000)
+![CSS3](https://img.shields.io/badge/CSS3-ffd21f?style=for-the-badge&logo=css3&logoColor=3d3000)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffd21f?style=for-the-badge&logo=javascript&logoColor=3d3000)
+![Python](https://img.shields.io/badge/Python-ffd21f?style=for-the-badge&logo=python&logoColor=3d3000)
+![Git](https://img.shields.io/badge/Git-ffd21f?style=for-the-badge&logo=git&logoColor=3d3000)
+![GitHub](https://img.shields.io/badge/GitHub-ffd21f?style=for-the-badge&logo=github&logoColor=3d3000)
+![VS Code](https://img.shields.io/badge/VS_Code-ffd21f?style=for-the-badge&logo=visualstudiocode&logoColor=3d3000)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕊️ Zëri i Heshtur — The Silent Voice</h3>
+      <h3>Zëri i Heshtur — The Silent Voice</h3>
       <p>Awareness platform against blood feuds in Albania: anonymous stories, practical resources and community support.</p>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/HTML-ffd21f?style=flat-square&logo=html5&logoColor=3d3000"/>
+      <img src="https://img.shields.io/badge/CSS-ffd21f?style=flat-square&logo=css3&logoColor=3d3000"/>
       <br/><br/>
       <a href="https://github.com/flora209/zeri-i-heshtur-The-Silent-Voice">View project →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌿 Enciklopedia e Bimëve — Plant Encyclopedia</h3>
+      <h3>Enciklopedia e Bimëve — Plant Encyclopedia</h3>
       <p>Static educational web app about plants: articles, filters, search and dark mode.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/JavaScript-ffd21f?style=flat-square&logo=javascript&logoColor=3d3000"/>
       <br/><br/>
       <a href="https://github.com/flora209/Enciklopedia-e-Bim-ve-Plant-Encyclopedia">View project →</a>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>📄 Automated Resume Screener</h3>
+      <h3>Automated Resume Screener</h3>
       <p>NLP-powered tool that matches resumes to job descriptions using semantic similarity and highlights missing skills.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NLP-7ee787?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Python-ffd21f?style=flat-square&logo=python&logoColor=3d3000"/>
+      <img src="https://img.shields.io/badge/NLP-ffd21f?style=flat-square"/>
       <br/><br/>
       <a href="https://github.com/flora209/automated-resume-screener">View project →</a>
     </td>
@@ -75,48 +77,50 @@
 
 ---
 
-## 📊 GitHub Stats
+## All my projects
+
+<!--PROJECTS:START-->
+_The list appears here after the first run of the "Update Projects" action._
+<!--PROJECTS:END-->
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=flora209&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=flora209&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=flora209&show_icons=true&bg_color=fffdf0&title_color=b87f00&icon_color=e6a100&text_color=3d3000&border_color=ffd21f" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=flora209&layout=compact&bg_color=fffdf0&title_color=b87f00&text_color=3d3000&border_color=ffd21f" alt="top languages"/>
 
+</div>
+
+---
+
+## Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/flora209/flora209/output/github-snake.svg" alt="snake animation" />
+</div>
+
+---
+
+<details>
+<summary><b>Take a break: play Cat Catch</b></summary>
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=flora209&theme=tokyonight&hide_border=true&background=0d1117" />
+A small browser game written in plain JavaScript. [Play it here](https://flora209.github.io/flora209/game.html).
 
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/flora209/flora209/output/github-snake-dark.svg" alt="snake animation" />
-</div>
-
----
-
-## 🎧 Fun fact
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="coding cat"/>
-
-*"Code. Debug. Repeat. Sip Coke."*
-
-</div>
+</details>
 
 ---
 
 <div align="center">
 
 
-### 📫 Let's connect
+### Let's connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-flora209-181717?style=for-the-badge&logo=github)](https://github.com/flora209)
+[![GitHub](https://img.shields.io/badge/GitHub-flora209-ffd21f?style=for-the-badge&logo=github&logoColor=3d3000)](https://github.com/flora209)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffd93d&height=100&section=footer" width="100%"/>
 
 </div>

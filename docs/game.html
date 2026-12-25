@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cat Catch</title>
+<style>body{margin:0;background:#fff8d6;color:#3d3000;font-family:Trebuchet MS,sans-serif;text-align:center}canvas{background:#fff;border:6px solid #ffd21f;border-radius:20px;max-width:94vw;max-height:75vh;touch-action:none}button{background:#ffd21f;border:0;border-radius:99px;padding:10px 28px;font-size:18px;font-weight:bold;color:#3d3000;cursor:pointer}</style>
+<h1>&#128049; Cat Catch</h1><p>Move with mouse, finger or arrow keys. Catch the fish, avoid the water!</p>
+<canvas id="c" width="400" height="500"></canvas><p><button id="b">Start</button></p>
+<script>
+const x=c.getContext('2d');let cat=200,items=[],score=0,lives=3,best=0,run=false,t=0;
+try{best=+localStorage.getItem('best')||0}catch(e){}
+const move=v=>cat=Math.max(25,Math.min(375,v));
+c.onpointermove=c.onpointerdown=e=>{const r=c.getBoundingClientRect();move((e.clientX-r.left)*400/r.width)};
+onkeydown=e=>{if(e.key==='ArrowLeft')move(cat-30);if(e.key==='ArrowRight')move(cat+30)};
+b.onclick=()=>{items=[];score=0;lives=3;t=0;run=true;b.blur()};
+function emoji(s,px,py,n){x.font=n+'px serif';x.textAlign='center';x.fillText(s,px,py)}
+let last=0;
+function loop(now){requestAnimationFrame(loop);const k=Math.min((now-last)/16.7,3)||1;last=now;
+x.clearRect(0,0,400,500);
+if(run){t+=k;if(t>40){t=0;items.push({x:30+Math.random()*340,y:-20,bad:Math.random()<.25})}
+for(const i of items){i.y+=(3+score/10)*k;if(!i.done&&i.y>440&&i.y<490&&Math.abs(i.x-cat)<40){i.done=true;i.bad?lives--:score++}}
+items=items.filter(i=>!i.done&&i.y<530);
+if(lives<=0){run=false;best=Math.max(best,score);try{localStorage.setItem('best',best)}catch(e){}b.textContent='Play again'}}
+for(const i of items)emoji(i.bad?'\u{1F4A7}':'\u{1F41F}',i.x,i.y,32);
+emoji('\u{1F431}',cat,480,52);
+x.fillStyle='#3d3000';x.font='bold 18px sans-serif';x.textAlign='left';x.fillText('Score '+score+'  Best '+best,12,26);x.textAlign='right';x.fillText('\u2764 '+lives,388,26);
+if(!run&&lives<=0){x.textAlign='center';x.font='bold 32px sans-serif';x.fillText('Game over!',200,240)}}
+requestAnimationFrame(loop);
+</script>

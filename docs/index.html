@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flora | Portfolio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffdf4;color:#332b0a;font:16px/1.6 system-ui,sans-serif}
+header{background:#ffd93d;padding:64px 16px;text-align:center}
+h1{margin:0;font-size:44px}
+main{max-width:860px;margin:auto;padding:16px}
+h2{border-bottom:4px solid #ffd93d;display:inline-block;margin-top:40px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:#fff;border:1px solid #f3dc7a;border-radius:14px;padding:18px;overflow-wrap:anywhere}
+.card h3{margin:0 0 6px;font-size:18px}
+a{color:#7a5900}
+.btn{display:inline-block;margin:18px 6px 0;background:#fff;border-radius:99px;padding:8px 22px;text-decoration:none;font-weight:600}
+span.tag{background:#fff3b0;border-radius:99px;padding:4px 12px;margin:0 6px 8px 0;display:inline-block}
+footer{text-align:center;padding:32px 16px}
+</style>
+</head>
+<body>
+<header>
+<h1>Flora</h1>
+<p>Computer Science student from Tirana, Albania<br>Frontend development, Python and NLP</p>
+<a class="btn" href="#projects">My projects</a><a class="btn" href="https://github.com/flora209">GitHub</a>
+</header>
+<main>
+<h2>About me</h2>
+<p>I love building clean, useful frontends and exploring NLP and AI with Python. I am currently learning React, TypeScript and transformers, and I enjoy building projects that help people.</p>
+<h2>Skills</h2>
+<p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></p>
+<h2 id="projects">Projects</h2>
+<div class="grid" id="list">
+<article class="card"><h3><a href="https://github.com/flora209/zeri-i-heshtur-The-Silent-Voice">Zëri i Heshtur (The Silent Voice)</a></h3><p>Awareness platform against blood feuds in Albania: anonymous stories, practical resources and community support.</p></article>
+<article class="card"><h3><a href="https://github.com/flora209/Enciklopedia-e-Bim-ve-Plant-Encyclopedia">Enciklopedia e Bimëve (Plant Encyclopedia)</a></h3><p>Educational web app about plants with articles, filters, search and dark mode.</p></article>
+<article class="card"><h3><a href="https://github.com/flora209/automated-resume-screener">Automated Resume Screener</a></h3><p>NLP tool that matches resumes to job descriptions and highlights missing skills.</p></article>
+</div>
+</main>
+<footer><a href="game.html">Take a break: Cat Catch</a></footer>
+<script>
+// Adds every other public repository; the three cards above keep their own descriptions.
+const list=document.getElementById('list');
+const known=[...list.querySelectorAll('h3 a')].map(a=>a.href.split('/').pop().toLowerCase()).concat('flora209');
+fetch('https://api.github.com/users/flora209/repos?per_page=100&sort=created')
+.then(r=>r.ok?r.json():[])
+.then(repos=>repos.filter(r=>!r.fork&&!known.includes(r.name.toLowerCase())).forEach(r=>{
+  const card=document.createElement('article');card.className='card';
+  const h=document.createElement('h3'),a=document.createElement('a'),p=document.createElement('p');
+  a.href=r.html_url;a.textContent=r.name.replace(/[-_]+/g,' ');
+  p.textContent=r.description||r.language||'';
+  h.append(a);card.append(h,p);list.append(card);
+}))
+.catch(()=>{});
+</script>
+</body>
+</html>

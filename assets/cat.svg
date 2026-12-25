@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+<style>
+.tail{transform-origin:272px 180px;animation:tail 1.6s ease-in-out infinite alternate}
+@keyframes tail{from{transform:rotate(-14deg)}to{transform:rotate(18deg)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.paw{animation:tap .8s ease-in-out infinite alternate}
+@keyframes tap{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+.ball{animation:roll 2.4s ease-in-out infinite alternate}
+@keyframes roll{from{transform:translateX(0)}to{transform:translateX(34px)}}
+.heart{animation:up 3s ease-in infinite}
+@keyframes up{0%{transform:translateY(10px);opacity:0}30%{opacity:1}100%{transform:translateY(-35px);opacity:0}}
+</style>
+<rect width="400" height="240" rx="24" fill="#fff8d6"/>
+<ellipse cx="210" cy="212" rx="150" ry="12" fill="#f3df8c"/>
+<path class="tail" d="M272 190C330 200 335 140 310 115" fill="none" stroke="#f5b800" stroke-width="20" stroke-linecap="round"/>
+<ellipse cx="220" cy="165" rx="65" ry="48" fill="#ffd21f"/>
+<ellipse cx="200" cy="175" rx="32" ry="34" fill="#fff"/>
+<path d="M138 75L142 25L180 55Z M222 55L260 25L262 75Z" fill="#ffd21f" stroke="#ffd21f" stroke-width="8" stroke-linejoin="round"/>
+<path d="M148 62L149 40L167 54Z M235 54L253 40L254 62Z" fill="#fff"/>
+<ellipse cx="200" cy="96" rx="68" ry="55" fill="#ffd21f"/>
+<ellipse cx="200" cy="120" rx="34" ry="24" fill="#fff"/>
+<g fill="#3d3000"><ellipse class="eye" cx="174" cy="92" rx="8" ry="11"/><ellipse class="eye" cx="226" cy="92" rx="8" ry="11"/></g>
+<path d="M193 110H207L200 118Z" fill="#ff8fa3"/>
+<path d="M200 118Q192 130 184 122M200 118Q208 130 216 122" fill="none" stroke="#3d3000" stroke-width="3" stroke-linecap="round"/>
+<path d="M155 112L112 104M155 122L114 128M245 112L288 104M245 122L286 128" stroke="#b78b00" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="236" cy="206" rx="20" ry="11" fill="#fff" stroke="#f5b800" stroke-width="3"/>
+<ellipse class="paw" cx="166" cy="204" rx="20" ry="11" fill="#fff" stroke="#f5b800" stroke-width="3"/>
+<g class="ball"><circle cx="80" cy="192" r="19" fill="#fff" stroke="#f5b800" stroke-width="4"/><path d="M66 182Q84 188 92 205M63 193Q76 196 80 210M76 174Q94 180 98 196" fill="none" stroke="#f5b800" stroke-width="3"/></g>
+<path class="heart" d="M320 70c-8-16-30-4-15 10l15 13 15-13c15-14-7-26-15-10z" fill="#f5b800"/>
+</svg>
