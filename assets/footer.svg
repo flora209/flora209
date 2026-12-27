@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="900" height="140">
+<style>text{font-family:'Trebuchet MS',Verdana,sans-serif;fill:#332b0a}.m{font-family:Consolas,Menlo,monospace;font-size:15px}.tail{transform-origin:32px 40px;animation:tail 1.4s ease-in-out infinite alternate}@keyframes tail{from{transform:rotate(-12deg)}to{transform:rotate(16deg)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}.walk{animation:w 14s linear infinite}@keyframes w{from{transform:translateX(-120px)}to{transform:translateX(1020px)}}.hop{animation:h .45s ease-in-out infinite alternate}@keyframes h{to{transform:translateY(-6px)}}</style>
+<rect width="900" height="140" rx="18" fill="#fff6c7"/><text x="450" y="32" font-size="20" text-anchor="middle">Thanks for stopping by</text><rect y="122" width="900" height="6" fill="#ffd93d"/><g class="walk"><g class="hop"><g transform="translate(40 82) scale(0.68)">
+<path class="tail" d="M32 40C70 46 74 8 56-2" fill="none" stroke="#f5b800" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="10" cy="34" rx="30" ry="22" fill="#ffc400"/>
+<path d="M-38-14L-36-42L-16-28ZM2-28L22-42L24-14Z" fill="#ffc400" stroke="#ffc400" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="-7" cy="-4" rx="33" ry="28" fill="#ffc400"/><ellipse cx="-7" cy="8" rx="17" ry="12" fill="#fff"/>
+<g fill="#332b0a"><ellipse class="eye" cx="-20" cy="-8" rx="4" ry="6"/><ellipse class="eye" cx="6" cy="-8" rx="4" ry="6"/></g>
+<path d="M-11 3H-3L-7 7Z" fill="#ff8fa3"/><path d="M-7 7Q-11 13-15 9M-7 7Q-3 13 1 9" fill="none" stroke="#332b0a" stroke-width="1.6"/>
+<ellipse cx="-12" cy="53" rx="11" ry="6" fill="#fff" stroke="#f5b800" stroke-width="2"/><ellipse cx="22" cy="53" rx="11" ry="6" fill="#fff" stroke="#f5b800" stroke-width="2"/></g></g></g>
+</svg>
