@@ -18,7 +18,7 @@
 ## All projects
 
 <!--PROJECTS:START-->
-| Project | About | Language |
+| 🐱 Project | About | Language |
 |---|---|---|
 | [**face-detection**](https://github.com/flora209/face-detection) | Real-time face detection desktop application using Java, OpenCV and JavaFX. | CSS |
 | [**automated-resume-screener**](https://github.com/flora209/automated-resume-screener) | NLP-powered tool that matches resumes to job descriptions using semantic similarity and highlights missing skills | Python |
