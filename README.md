@@ -6,6 +6,10 @@
 
 <img src="assets/skills.svg" width="100%" alt="HTML, CSS, JavaScript, Python, NLP, React, TypeScript, Git, GitHub, VS Code"/>
 
+## About me
+
+<img src="assets/about.svg" width="100%" alt="I build frontends with HTML, CSS and JavaScript, explore NLP and AI with Python, and am learning React, TypeScript and transformers. Powered by coffee and Coca-Cola."/>
+
 ## Featured projects
 
 <a href="https://github.com/flora209/zeri-i-heshtur-The-Silent-Voice"><img src="assets/card1.svg" width="49%" alt="zeri-i-heshtur-The-Silent-Voice"/></a>
