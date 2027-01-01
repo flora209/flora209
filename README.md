@@ -24,8 +24,8 @@
 <!--PROJECTS:START-->
 | 🐱 Project | About | Language |
 |---|---|---|
-| [**resume-screener**](https://github.com/flora209/resume-screener) | - | Python |
-| [**face-detection**](https://github.com/flora209/face-detection) | Real-time face detection desktop application using Java, OpenCV and JavaFX. | CSS |
+| [**resume-screener**](https://github.com/flora209/resume-screener) | Flask app that ranks resumes against a job description using NLP. | Python |
+| [**face-detection**](https://github.com/flora209/face-detection) | Real-time face detection desktop application using Java, OpenCV and JavaFX. | Java |
 | [**Enciklopedia-e-Bim-ve-Plant-Encyclopedia**](https://github.com/flora209/Enciklopedia-e-Bim-ve-Plant-Encyclopedia) | Web app edukativ statik (HTML/CSS/JS) për botën bimore, artikuj, filtrime, kërkim dhe dark mode. Disa info mund të jenë të pasakta, kërkoj ndjesë! Static educational web app about plants, articles, filters, search and dark mode. Some info may be inaccurate, apologies! | JavaScript |
 | [**zeri-i-heshtur-The-Silent-Voice**](https://github.com/flora209/zeri-i-heshtur-The-Silent-Voice) | Awareness platform against blood feuds in Albania — psychological &amp; social impact, anonymous stories, practical resources, and community support. Built with HTML &amp; CSS./Platformë ndërgjegjësuese kundër gjakmarrjes — pasojat psikologjike e sociale, histori anonime, burime mbështetëse dhe këshilla praktike. HTML &amp; CSS. | HTML |
 <!--PROJECTS:END-->

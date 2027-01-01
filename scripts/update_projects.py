@@ -22,13 +22,18 @@ def fetch():
         page += 1
 
 
+# Fixed values for repositories where GitHub's data is missing or wrong.
+ABOUT = {"resume-screener": "Flask app that ranks resumes against a job description using NLP."}
+LANGUAGE = {"face-detection": "Java"}
+
+
 def table(repos):
     rows = ["| 🐱 Project | About | Language |", "|---|---|---|"]
     for r in repos:
         if r["fork"] or r["private"] or r["name"].lower() == USER.lower():
             continue
-        about = escape(" ".join((r["description"] or "-").split())).replace("|", "&#124;")
-        rows.append(f"| [**{r['name']}**]({r['html_url']}) | {about} | {r['language'] or '-'} |")
+        about = escape(" ".join((ABOUT.get(r["name"]) or r["description"] or "-").split())).replace("|", "&#124;")
+        rows.append(f"| [**{r['name']}**]({r['html_url']}) | {about} | {LANGUAGE.get(r['name']) or r['language'] or '-'} |")
     return "\n".join(rows)
 
 
