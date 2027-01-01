@@ -14,7 +14,7 @@
 
 <a href="https://github.com/flora209/zeri-i-heshtur-The-Silent-Voice"><img src="assets/card1.svg" width="49%" alt="zeri-i-heshtur-The-Silent-Voice"/></a>
 <a href="https://github.com/flora209/Enciklopedia-e-Bim-ve-Plant-Encyclopedia"><img src="assets/card2.svg" width="49%" alt="Enciklopedia-e-Bim-ve-Plant-Encyclopedia"/></a>
-<a href="https://github.com/flora209/automated-resume-screener"><img src="assets/card3.svg" width="49%" alt="automated-resume-screener"/></a>
+<a href="https://github.com/flora209/resume-screener"><img src="assets/card3.svg" width="49%" alt="resume-screener"/></a>
 <a href="https://github.com/flora209/face-detection"><img src="assets/card4.svg" width="49%" alt="face-detection"/></a>
 
 </div>
